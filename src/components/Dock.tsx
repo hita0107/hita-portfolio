@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { publicPath } from "@/lib/publicPath";
 
 const links = [
-  { href: "/", label: "Index" },
+  { href: "/", label: "Home" },
   { href: "/about/", label: "About" },
   { href: "/work/", label: "Work" },
 ] as const;
